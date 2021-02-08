@@ -16,9 +16,9 @@
     + [ITSoneDB vs. shotgun mapping tool](#itsonedb-vs-shotgun-mapping-tool-1)
   * [BioMaS (Bioinformatic analysis of Metagenomic ampliconS)](#biomas--bioinformatic-analysis-of-metagenomic-amplicons--1)
   * [Primer Design](#primer-design)
-    + [Barcoding gap](#barcoding-gap-1)
+  * [Barcoding gap](#barcoding-gap-1)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 
@@ -567,8 +567,8 @@ Three outputs are produced:
 
 3.  Efficiency, coverage and matching bias of the new designed primers;
 
-### Barcoding gap
-
+Barcoding gap
+-------------
 Considering a specific sequence collection (e.g. ITS1 sequences
 belonging to two *Aspergillus* species), the barcoding gap corresponds
 to the difference between the greatest intra-specific distance and the
@@ -606,7 +606,8 @@ are also listed two BG measures:
 *Supplementary Figure 15: The obtained boxplot picture for the measured
 genetic distances for Saccharomyces cerevisiae.*
 
-**References**
+References
+-------------
 
 Blankenberg,D. *et al.* (2010) Galaxy: a web-based genome analysis tool
 for experimentalists. *Current protocols in molecular biology / edited
