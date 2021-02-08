@@ -1,13 +1,13 @@
 - [Introduction](#introduction)
   * [Galaxy environment setting](#galaxy-environment-setting)
-  * [Tools/Database implementation and deployment](#tools-database-implementation-and-deployment)
+  * [Tools and Database implementation and deployment](#tools-and-database-implementation-and-deployment)
     + [ITSoneDB](#itsonedb)
     + [ITSoneDB vs. shotgun mapping tool](#itsonedb-vs-shotgun-mapping-tool)
-    + [BioMaS (Bioinformatic analysis of Metagenomic ampliconS)](#biomas--bioinformatic-analysis-of-metagenomic-amplicons-)
-    + [QIIME (Quantitative Insight Into Microbial Ecology)](#qiime--quantitative-insight-into-microbial-ecology-)
-    + [QIIME2 (Quantitative Insight Into Microbial Ecology 2)](#qiime2--quantitative-insight-into-microbial-ecology-2-)
+    + [BioMaS (Bioinformatic analysis of Metagenomic ampliconS)](#biomas-bioinformatic-analysis-of-metagenomic-amplicons)
+    + [QIIME (Quantitative Insight Into Microbial Ecology)](#qiime-quantitative-insight-into-microbial-ecology)
+    + [QIIME2 (Quantitative Insight Into Microbial Ecology 2)](#qiime2-quantitative-insight-into-microbial-ecology-2)
     + [Mothur](#mothur)
-    + [Mopo16S (Multi-Objective Primer Optimisation for 16s experiments)](#mopo16s--multi-objective-primer-optimisation-for-16s-experiments-)
+    + [Mopo16S (Multi-Objective Primer Optimisation for 16s experiments)](#mopo16s-multi-objective-primer-optimisation-for-16s-experiments)
     + [Barcoding gap](#barcoding-gap)
 - [Tools accessibility and use](#tools-accessibility-and-use)
   * [How to register in ITSoneWB](#how-to-register-in-itsonewb)
@@ -61,7 +61,7 @@ deploy the cluster are hosted on github:
 A comprehensive description of Galaxy environment deployment is
 available in (Tangaro *et al.*, 2020).
 
-Tools/Database implementation and deployment
+Tools and Database implementation and deployment
 --------------------------------------------
 
 ### ITSoneDB 
